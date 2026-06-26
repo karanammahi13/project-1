@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔍 Lost & Found Management System</h1>
+
+    <div class="form-box">
+
+        <input type="text" id="itemName" placeholder="Item Name">
+
+        <select id="itemType">
+            <option value="Lost">Lost Item</option>
+            <option value="Found">Found Item</option>
+        </select>
+
+        <input type="text" id="location" placeholder="Location">
+
+        <input type="file" id="itemImage" accept="image/*">
+
+        <button onclick="addItem()">Submit</button>
+
+    </div>
+
+    <div class="search-box">
+        <h2>Search Item</h2>
+
+        <input type="text" id="searchInput" placeholder="Search by Item Name">
+
+        <button onclick="searchItem()">Search</button>
+
+        <div id="searchResult"></div>
+    </div>
+
+    <div class="lists">
+
+        <div class="section">
+            <h2>Lost Items</h2>
+            <div id="lostList"></div>
+        </div>
+
+        <div class="section">
+            <h2>Found Items</h2>
+            <div id="foundList"></div>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Matched Items</h2>
+        <div id="matchList"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
